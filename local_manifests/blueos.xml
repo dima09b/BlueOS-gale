@@ -1,0 +1,5 @@
+<manifest>
+  <remote name="blueos" fetch="https://github.com/m89wppy" />
+  <project path="vendor/blueos" name="BlueOS" remote="blueos" revision="refs/heads/main" />
+  <project path="vendor/xiaomi/gale" name="TheMuppets/proprietary_vendor_xiaomi_gale" remote="github" revision="lineage-24.0" clone-depth="1" />
+</manifest>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LineageOS revisions used to export the BlueOS 1.1.1 patch series. See BUILDING.md. -->
+<manifest>
+  <extend-project name="LineageOS/android_frameworks_base" path="frameworks/base" revision="2b6dce09677a79238196ffb0dbb7d1ccd8243abe" />
+  <extend-project name="LineageOS/android_frameworks_av" path="frameworks/av" revision="a4cbc7eac824fcf845a8115d23b76807e94fa8d3" />
+  <extend-project name="LineageOS/android_packages_apps_Settings" path="packages/apps/Settings" revision="43296e921508de6d1152c3b44d736bd528d09ff3" />
+  <extend-project name="LineageOS/android_packages_apps_LineageParts" path="packages/apps/LineageParts" revision="c4709df47418206a0b1ae2e5174a0459b7a2d344" />
+  <extend-project name="LineageOS/android_packages_apps_SetupWizard" path="packages/apps/SetupWizard" revision="4465a90710837dae1308a60423c2f506a23c5401" />
+  <extend-project name="LineageOS/android_packages_apps_ThemePicker" path="packages/apps/ThemePicker" revision="afd0e5ef52479895422d24b9a45fb113e470f19e" />
+  <extend-project name="LineageOS/android_packages_apps_DeskClock" path="packages/apps/DeskClock" revision="1ecb2d712df706066438973c82c2312695c5cb00" />
+  <extend-project name="LineageOS/android_packages_apps_Etar" path="packages/apps/Etar" revision="8173ec802ed046d1670ec03962e686e393a85335" />
+  <extend-project name="LineageOS/android_packages_apps_Glimpse" path="packages/apps/Glimpse" revision="389b8758e58d0b259ef7da73367863815e3f5ce4" />
+  <extend-project name="LineageOS/android_packages_apps_Launcher3" path="packages/apps/Launcher3" revision="b738420da2098e9f8ff5cb0774cab2821920e356" />
+  <extend-project name="LineageOS/android_packages_apps_WallpaperPicker2" path="packages/apps/WallpaperPicker2" revision="7cd8dcfb9d860e80d1be52f6d8d31f4574c2ea6a" />
+  <extend-project name="LineageOS/android_packages_apps_Updater" path="packages/apps/Updater" revision="1623c335bdc527d13f44b1a3cfff3a366e45f904" />
+  <extend-project name="LineageOS/android_bootable_recovery" path="bootable/recovery" revision="1cdebe4061372e9abb5dc738002ad6c707f7c534" />
+  <extend-project name="LineageOS/android_vendor_lineage" path="vendor/lineage" revision="a0465dc2d15a12d6aa39242cf5ff33a977cf27cc" />
+  <extend-project name="LineageOS/android_frameworks_libs_systemui" path="frameworks/libs/systemui" revision="0e181d3d5dd8456ee158d9ac8725d9cd59fecd28" />
+  <extend-project name="LineageOS/android_build_soong" path="build/soong" revision="e25cd8c9937ec7a739a209a310986064d4785dce" />
+</manifest>
